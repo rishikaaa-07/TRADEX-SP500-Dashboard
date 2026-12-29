@@ -1,8 +1,10 @@
 
 # TRADEX – S&P 500 Stock Market Analytics Dashboard
-<img width="1357" height="529" alt="image" src="https://github.com/user-attachments/assets/724c02bb-05c5-4bb8-9bc6-84713808773f" />
-<img width="1031" height="489" alt="image" src="https://github.com/user-attachments/assets/e88ca6e2-070c-4482-a84f-7b6b3bcebe3a" />
-<img width="1027" height="401" alt="image" src="https://github.com/user-attachments/assets/d7897e64-e354-4f67-880a-24af604a8d69" />
+<img width="1353" height="506" alt="image" src="https://github.com/user-attachments/assets/eca9872f-7ec7-49ce-8f5d-fb8e17de08a6" />
+<img width="1365" height="543" alt="image" src="https://github.com/user-attachments/assets/a75235f4-12e5-4b5a-b0eb-31d838b340b1" />
+<img width="959" height="526" alt="image" src="https://github.com/user-attachments/assets/d6f66948-eb40-473f-b820-fcc26bae8be4" />
+<img width="1365" height="511" alt="image" src="https://github.com/user-attachments/assets/eb43fcb1-adb3-42a1-bd3e-7fbf759831bc" />
+
 
 
 ## About the Project
