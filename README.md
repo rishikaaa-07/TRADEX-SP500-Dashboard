@@ -32,7 +32,7 @@ It retrieves S&P 500 company information from Wikipedia and historical stock mar
 
 1. Clone the repository:
 
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/rishikaaa-07/TRADEX-SP500-Dashboard/blob/main/README.md
 
 2. Install dependencies:
 
